@@ -11,7 +11,7 @@
 | 平台 | 当前状态 | 安装包 |
 | --- | --- | --- |
 | Android | 已提供 | `arcana-v1.0.0-20260714.apk` |
-| iOS | 暂未提供 | Apple Developer 账号仍在申请审核中，通过后将补充 iOS 安装方式 |
+| iOS | 已提供 | 通过testflight安装 |
 
 ## Android 安装
 
@@ -38,7 +38,7 @@ shasum -a 256 arcana-v1.0.0-20260714.apk
 
 ## iOS 说明
 
-Apple Developer 账号目前尚未申请通过，因此暂时无法提供 iOS 安装包。账号审核通过并完成签名与分发准备后，iOS 版本会在本仓库另行发布。
+需要通过testflight安装。安装链接：https://testflight.apple.com/join/wJp2Zkcx
 
 ## 版权说明
 
